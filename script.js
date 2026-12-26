@@ -3,11 +3,82 @@ document.getElementById('year').textContent = new Date().getFullYear();
 const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
 
-// fade sections in as they scroll into view (the story section animates itself)
+// ---- everything pops ----
 const io = new IntersectionObserver(es => es.forEach(e => {
-  if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
-}), { threshold: 0.12 });
-document.querySelectorAll('section:not(.hero):not(.story)').forEach(el => { el.classList.add('reveal'); io.observe(el); });
+  if (!e.isIntersecting) return;
+  e.target.classList.add('in');
+  io.unobserve(e.target);
+  // drop the stagger delay afterwards so hover effects stay snappy
+  setTimeout(() => e.target.style.setProperty('--d', '0s'), 1600);
+}), { threshold: 0.15 });
+
+if (!reduce) {
+  // cards, panels, photos, info boxes: spring in with a little random tilt, staggered
+  const seen = new Set();
+  document.querySelectorAll('.cols3 > *, .cols2 > *, .chips li').forEach(el => {
+    const i = [...el.parentElement.children].indexOf(el);
+    el.style.setProperty('--d', (i * 0.12) + 's');
+    seen.add(el);
+  });
+  document.querySelectorAll('.photo.small, .info, .form, .big, .intro, blockquote:not(.paper *), .ncc, .tag').forEach(el => seen.add(el));
+  seen.forEach(el => {
+    el.style.setProperty('--r', (Math.random() * 10 - 5).toFixed(1) + 'deg');
+    el.classList.add('pop');
+    io.observe(el);
+  });
+
+  // headings: each word bounces up in turn
+  const splitWords = h => {
+    let n = 0;
+    const walk = node => [...node.childNodes].forEach(c => {
+      if (c.nodeType === 3) {
+        const frag = document.createDocumentFragment();
+        c.textContent.split(/(\s+)/).forEach(t => {
+          if (!t.trim()) { frag.append(t); return; }
+          const s = document.createElement('span');
+          s.className = 'w'; s.textContent = t;
+          s.style.transitionDelay = (n++ * 0.09) + 's';
+          frag.append(s);
+        });
+        c.replaceWith(frag);
+      } else if (c.nodeType === 1 && c.tagName !== 'BR') walk(c);
+    });
+    walk(h);
+  };
+  document.querySelectorAll('section:not(.story) h2, .hero h1').forEach(h => {
+    h.setAttribute('aria-label', h.textContent.replace(/\s+/g, ' ').trim());
+    splitWords(h);
+    h.classList.add('words');
+    if (h.closest('.hero')) setTimeout(() => h.classList.add('in'), 150); else io.observe(h);
+  });
+
+  // little burst of shapes wherever you click
+  addEventListener('click', e => {
+    const bits = ['♥', '★', '✦', '●'], cols = ['#d98496', '#c2d34a', '#3d1d16', '#b34d66'];
+    for (let i = 0; i < 10; i++) {
+      const s = document.createElement('span');
+      s.className = 'burst';
+      s.textContent = bits[i % bits.length];
+      s.style.cssText = `left:${e.clientX}px;top:${e.clientY}px;color:${cols[i % cols.length]}`;
+      document.body.append(s);
+      const a = (Math.PI * 2 * i) / 10 + Math.random() * 0.5, d = 50 + Math.random() * 60;
+      s.animate([
+        { transform: 'translate(-50%,-50%) scale(.2)', opacity: 1 },
+        { transform: `translate(calc(-50% + ${Math.cos(a) * d}px), calc(-50% + ${Math.sin(a) * d}px)) scale(1.3) rotate(${Math.random() * 180}deg)`, opacity: 0 }
+      ], { duration: 750, easing: 'cubic-bezier(.2,.8,.3,1)' }).onfinish = () => s.remove();
+    }
+  });
+
+  // cards and panels tilt toward the cursor
+  document.querySelectorAll('.card, .panel').forEach(el => {
+    el.addEventListener('mousemove', e => {
+      const b = el.getBoundingClientRect();
+      const x = (e.clientX - b.left) / b.width - 0.5, y = (e.clientY - b.top) / b.height - 0.5;
+      el.style.transform = `perspective(800px) rotateX(${(-y * 10).toFixed(1)}deg) rotateY(${(x * 10).toFixed(1)}deg) translateY(-6px)`;
+    });
+    el.addEventListener('mouseleave', () => { el.style.transform = ''; });
+  });
+}
 
 // count up the service numbers
 document.querySelectorAll('.num').forEach(n => {

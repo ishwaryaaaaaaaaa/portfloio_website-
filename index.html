@@ -4,11 +4,11 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Ishwarya Mohan | AI Engineer</title>
-  <meta name="claude:search" content="A multi-section personal site for an AI and machine learning student, in a playful pink, cream, lime and chocolate-brown style with big chunky condensed headings. It covers current work, past projects, experience, hackathons and competitions, skills, clubs and teams, and a contact form. Also called a developer portfolio or profile page.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Anton&family=Bricolage+Grotesque:wght@400;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <meta name="theme-color" content="#3d1d16">
+  <link rel="stylesheet" href="style.css?v=rose3">
 </head>
 <body>
   <header class="nav">
@@ -33,7 +33,7 @@
       <div class="hero-top">
         <h1>HI, I'M<br>ISHWARYA.</h1>
         <div class="intro">
-          <p>An AI engineer in the making who builds <b>agentic AI and LLM systems</b> for real-world impact</p>
+          <p>A <b>metallurgy student</b> at IIT Kharagpur who builds <b>agentic AI and LLM systems</b> for real-world impact</p>
           <a class="link" href="#current">Explore my work</a>
         </div>
       </div>
@@ -67,16 +67,28 @@
     <div class="wrap">
       <h2>WHAT I'M BUILDING NOW</h2>
       <div class="cols2 gap">
+        <article class="panel lime">
+          <span class="tag">Building now · PLE</span>
+          <h3>Cheaper Models for Hard Engineering Problems</h3>
+          <p>Harnessing a low-cost model, with token optimisation, to solve civil, mechanical and electrical engineering problems that would otherwise take hours of skilled work. My focus is making the agent itself better.</p>
+        </article>
+        <article class="panel cream">
+          <span class="tag">AI Club · Finance</span>
+          <h3>Amogh, a Compliance Agent</h3>
+          <p>An agent that auto-fills AIF forms. We are building it as an end-to-end product, not just a prototype, with customer focus and market analysis. I work on the finance side.</p>
+        </article>
         <article class="panel cream">
           <span class="tag">Research · Jun 2026 – Present</span>
           <h3>Agentic AI Debate for Financial Decision-Making</h3>
           <p>A multi-agent attention framework where agents reach a fair compromise using game theory, with reinforcement-learning-driven goal allocation. Agents move continuously through attribute space using rotation-equivalent sine–cosine embeddings.</p>
-          <a class="link" href="https://github.com/ishwaryaaaaaaaaa/RESEARCH_iNTERN_AGENTDEBATE">View on GitHub</a>
+          <p>Latest study: when do agents with partial information reach the same answer as one that sees everything? Tested on 30 US-listed companies using their SEC filings. Working research, not yet published.</p>
+          <a class="link" href="https://github.com/ishwaryaaaaaaaaa/Phase1_meeting">Read the Company Debate study</a>
         </article>
-        <article class="panel lime todo">
-          <span class="tag">In progress</span>
-          <h3>[Another current project]</h3>
-          <p>[One or two lines on what it is and where it stands.]</p>
+        <article class="panel lime">
+          <span class="tag">Research reproduction</span>
+          <h3>Softness-Aware Clarifying Agents</h3>
+          <p>An independent rebuild of the "Let Me Clarify" paper on soft attributes, written from the paper's description since it ships no code. A Softness Agent scores how vague a request is using a Vendi score over 10 interpretations, a Clarifying Question Agent asks instead of guessing, and a Function Generation Agent then scores the essays. Includes a live view of the whole process.</p>
+          <a class="link" href="https://github.com/ishwaryaaaaaaaaa/Attrify">View on GitHub</a>
         </article>
       </div>
     </div>
@@ -86,22 +98,48 @@
     <div class="wrap">
       <h2>PAST PROJECTS</h2>
       <div class="cols3 cards">
+        <article class="card lime">
+          <div class="thumb">BIKI</div>
+          <h3>BIKI, a physics tutor that remembers</h3>
+          <p>An adaptive tutor for Class 9 motion and forces. It follows the conversation, cites the NCERT page behind each answer, says so when something isn't in its sources, and tracks the misconceptions a student keeps repeating. Built with FastAPI, React and Gemini. The demo is slow to wake up, and its login is in the README.</p>
+          <a class="link" href="https://biki-tutor.onrender.com/">Try the live demo</a>
+          <a class="link" href="https://github.com/ishwaryaaaaaaaaa/BIKI">View code and login</a>
+        </article>
+        <article class="card">
+          <div class="thumb">Sahayak</div>
+          <h3>Sahayak, a voice-first helpline</h3>
+          <p>A co-built, 5-agent helpline that connects rural Indian callers to government health and finance schemes, and to NGOs who can help them apply. Built with CrewAI, LLaMA 3.3 70B, Whisper and Sarvam AI.</p>
+          <a class="link" href="https://huggingface.co/spaces/Ishwaryashriiiiiiiii/Sahayak">Try the live demo</a>
+          <a class="link" href="https://github.com/ishwaryaaaaaaaaa/sahayak">View code</a>
+        </article>
+        <article class="card lime">
+          <div class="thumb">Acadza Check</div>
+          <h3>From "Report error" to a safe fix</h3>
+          <p>Students tap "Report error" and type anything. An AI engine works out what is really wrong and proposes the smallest edit, and two blind solvers must agree before an answer key changes. It got 42 of 44 verdicts right against my own hand labels, with zero harmful auto-applies.</p>
+          <a class="link" href="https://github.com/ishwaryaaaaaaaaa/Acadza_AI_intern">View Project</a>
+        </article>
         <article class="card">
           <div class="thumb">GraphRAG</div>
-          <h3>[GraphRAG project name]</h3>
-          <p>[What it does, what graph and retrieval approach it uses, and what you learned.]</p>
+          <h3>Decisive</h3>
+          <p>An agent that never advises you from something that stopped being true. Its memory is a FalkorDB graph where every fact has a lifetime, only current facts reach an answer, and you can trace exactly which ones were used.</p>
           <a class="link" href="https://github.com/ishwaryaaaaaaaaa/GraphyAgents">View Project</a>
         </article>
-        <article class="card lime todo">
-          <div class="thumb">Robot</div>
-          <h3>[Robot project name]</h3>
-          <p>[What the robot does, the hardware and software you used, and your part.]</p>
+        <article class="card lime">
+          <div class="thumb">Skynet</div>
+          <h3>Flight disruption recovery</h3>
+          <p>An aircraft is grounded and two training flights need a new plan. A planner agent proposes, plain code checks every rule, and a human approves the exact plan. Tested on synthetic data with 122 passing tests, and no run ended with a rule-breaking plan.</p>
+          <a class="link" href="https://github.com/ishwaryaaaaaaaaa/AIRMAN_AI">View Project</a>
         </article>
-        <article class="card todo">
+        <article class="card">
           <div class="thumb">SIH</div>
-          <h3>[Smart India Hackathon project name]</h3>
-          <p>[The problem statement, your solution and how far it went.]</p>
+          <h3>Sovereign AI for MRPL</h3>
+          <p>Smart India Hackathon. MRPL works with a lot of confidential data, so cloud APIs aren't safe for it. Our team of 6 designed an offline-model system that keeps data inside the organisation and takes over manual work, planning the agentic layer, token optimisation and server optimisation, and built a website for it. Currently at the proposal stage.</p>
           <a class="link" href="https://github.com/ishwaryaaaaaaaaa/SIH-2026">View Project</a>
+        </article>
+        <article class="card lime">
+          <div class="thumb">Robot Autonomy</div>
+          <h3>Quadruped that runs and leaps</h3>
+          <p>A course project at IIT Kharagpur: training a simulated Unitree Go1 quadruped in MuJoCo to run, leap and land using reinforcement and imitation learning. 30+ training runs. I worked on the walking and jumping experiments.</p>
         </article>
         <article class="card">
           <div class="thumb">Dec 2025 – Feb 2026</div>
@@ -110,9 +148,23 @@
           <a class="link" href="https://github.com/ishwaryaaaaaaaaa/LexAI">View Project</a>
         </article>
         <article class="card lime">
+          <div class="thumb">CrewAI</div>
+          <h3>Internship Application Agent</h3>
+          <p>A multi-agent system that takes the grunt work out of applying. It fills startup forms with a cover letter using Playwright, finds relevant professors and drafts (never sends) Gmail emails to them, and hands over direct links for big-tech roles. Built with CrewAI, Groq, Serper and the Gmail API.</p>
+          <a class="link" href="https://github.com/ishwaryaaaaaaaaa/JobHunt">View Project</a>
+        </article>
+        <article class="card">
+          <div class="thumb">NumPy only</div>
+          <h3>Neural network from scratch</h3>
+          <p>A clothing-image classifier with every forward pass, gradient and weight update written by hand, with no PyTorch or TensorFlow. It reaches about 89% accuracy on Fashion-MNIST. Draw something and it guesses in your browser.</p>
+          <a class="link" href="https://ishwaryaaaaaaaaa.github.io/fashion-mnist-classifier/">Try the live demo</a>
+          <a class="link" href="https://github.com/ishwaryaaaaaaaaa/Neural_network-from-scratch-">View code</a>
+        </article>
+        <article class="card lime">
           <div class="thumb">Apr – Jul 2026</div>
           <h3>Adaptive Reasoning Visualizer</h3>
           <p>Uses per-token Shannon entropy to branch LLM reasoning only where the model is unsure, with a self-consistency voting scorer. Benchmarked against greedy and always-branch-k baselines.</p>
+          <a class="link" href="https://github.com/ishwaryaaaaaaaaa/eager_research_project">View Project</a>
         </article>
       </div>
     </div>
@@ -132,11 +184,24 @@
             <li>Developing a multi-agent attention framework for game-theoretic fair compromise with RL-driven goal allocation.</li>
           </ul>
         </div>
-        <div class="tl-item todo">
-          <span class="when">[Dates]</span>
-          <h3>[Your role], AI Club</h3>
-          <p>[Club name and what it does.]</p>
-          <ul><li>[What you built, organised or led.]</li><li>[A result or number you're proud of.]</li></ul>
+        <div class="tl-item">
+          <span class="when">Aug 2026 – Present</span>
+          <h3>Undergraduate Student Researcher, IIT Kharagpur (with TCS)</h3>
+          <p>Under Prof. Amlan Chakrabarti.</p>
+          <ul>
+            <li>Coding a multi-agent system that identifies repetitive tasks in the software development lifecycle.</li>
+            <li>Implementing a coordinating agent that spawns task-specific sub-agents to automate identified workflows.</li>
+            <li>Testing agent-based automation against rule-based (RPA) baselines on sample SDLC tasks.</li>
+          </ul>
+        </div>
+        <div class="tl-item">
+          <span class="when">Dec 2026 – Present</span>
+          <h3>Student Member, AI Club, IIT Kharagpur</h3>
+          <p>The club builds AI applications as end-to-end products, paired with market analysis.</p>
+          <ul>
+            <li>Working towards Amogh, a compliance agent that auto-fills AIF forms.</li>
+            <li>Taking on the finance side of the product.</li>
+          </ul>
         </div>
       </div>
     </div>
@@ -146,22 +211,63 @@
     <div class="wrap">
       <h2>HACKATHONS &amp; COMPETITIONS</h2>
       <div class="cols3 cards">
-        <article class="card">
+        <article class="card lime">
           <div class="thumb">Grand Finalist</div>
-          <h3>The Arch: RAG and Agentic AI Hackathon</h3>
+          <h3>Sahayak at The Arch: RAG and Agentic AI Hackathon</h3>
           <p>Jun 2026. Ranked 1st among 400+ teams in the semifinals. Built a 5-agent CrewAI welfare assistance platform with a Whisper, Llama 3.3 70B and SarvamTTS multilingual voice-to-voice pipeline.</p>
           <a class="link" href="https://github.com/ishwaryaaaaaaaaa/sahayak">View Project</a>
         </article>
-        <article class="card lime">
+        <article class="card">
           <div class="thumb">Finalist</div>
           <h3>MATRISK AI, Excavate Hackathon 2026</h3>
-          <p>Mar 2026. Predicted six properties of 5,500 materials: R=0.77 on density and F1=0.835 on band-gap classification, plus a CGCNN prototype for elastic moduli.</p>
+          <p>Top 9 finalists at EXCAVATE by COMPOSIT, built and presented solo. Predicted six properties of 5,500 materials: R=0.77 on density and F1=0.835 on band-gap classification, plus a CGCNN prototype for elastic moduli.</p>
           <a class="link" href="https://github.com/ishwaryaaaaaaaaa/excavate_matrisk-AI">View Project</a>
+        </article>
+        <article class="card lime">
+          <div class="thumb">Open-IIT</div>
+          <h3>Self-correcting address geocoder</h3>
+          <p>A team project for the CreditNirvana problem statement. It learns from past field visits to correct where messy Indian addresses really are, cutting median error from 376 m to 81 m on surveyed locations. Every decision is deterministic and can be audited.</p>
+          <a class="link" href="https://github.com/ishwaryaaaaaaaaa/Open-IIT">View Project</a>
         </article>
         <article class="card">
           <div class="thumb">Hackathon</div>
           <h3>AI Bug Triage &amp; Verification Operator</h3>
           <p>Nov 2025, Ship to Get Hired, Gappy AI Lemma SDK. A two-agent CrewAI pipeline across GitHub, Slack and email that cleared about 2 of every 3 straightforward bugs end to end.</p>
+        </article>
+        <article class="card lime">
+          <div class="thumb">DataQuest</div>
+          <h3>StreamSight, Megalith IIT Kharagpur</h3>
+          <p>Team StackUnderflow built a real-time conversational system that stays correct as data changes. It ingests live news with Pathway, indexes each update immediately and answers with retrieval-augmented generation via OpenRouter.</p>
+          <a class="link" href="https://github.com/ishwaryaaaaaaaaa/dataquest-hacakthon-stackunderflow">View Project</a>
+        </article>
+        <article class="card">
+          <div class="thumb">Certificate</div>
+          <h3>Summer Analytics 2025</h3>
+          <p>Certificate of Excellence from the Consulting &amp; Analytics Club, IIT Guwahati. Six weeks of data science and machine learning on real problems, placed in the top 10 percentile of the cohort.</p>
+        </article>
+        <article class="card lime">
+          <div class="thumb">Program</div>
+          <h3>McKinsey Forward</h3>
+          <p>Joined the McKinsey &amp; Company Forward program to build practical skills for the future.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="pink" id="writing">
+    <div class="wrap">
+      <h2>I EXPLAIN AI</h2>
+      <div class="cols2 gap">
+        <article class="panel cream">
+          <span class="tag">LinkedIn · 2,100+ followers</span>
+          <h3>Writing that makes hard ideas click</h3>
+          <p>I write short, plain-language breakdowns of how AI works: tokenization and embeddings, self-attention with a Spotify analogy, why "Attention Is All You Need" mattered, and why a vague prompt like "make it outstanding" fails.</p>
+          <a class="link" href="https://www.linkedin.com/in/ishwaryaamohann/">Read my posts</a>
+        </article>
+        <article class="panel lime">
+          <span class="tag">Build in public</span>
+          <h3>Learn it, then rebuild it</h3>
+          <p>I like to understand a paper by rebuilding it, then write down what I learned. The Softness Agent started that way, and so did the internship application agent.</p>
         </article>
       </div>
     </div>
@@ -191,20 +297,20 @@
     <div class="wrap">
       <h2>BEYOND THE CODE</h2>
       <div class="cols3 cards">
-        <article class="card todo">
+        <article class="card">
           <div class="thumb">SHARE</div>
-          <h3>[Your role], SHARE</h3>
-          <p>[What SHARE is and what you did there.]</p>
+          <h3>Associate Member, SHARE</h3>
+          <p>The consulting and analytics club of IIT Kharagpur, working on strategy, consulting and finance. I took part in a lot of the finance work.</p>
         </article>
         <article class="card lime">
           <div class="thumb">Dance</div>
           <h3>Member, Breakfree</h3>
           <p>Technology Dance Society. Performed Western and hip-hop dance at Foundation Day and Spring Fest.</p>
         </article>
-        <article class="card todo">
+        <article class="card">
           <div class="thumb">Team Kart</div>
-          <h3>[Your role], Team Kart KGP</h3>
-          <p>[What the team builds and what you worked on.]</p>
+          <h3>Corporate and Public Relations, Team Kart KGP</h3>
+          <p>Worked on taking the team's kart to more people and bringing in more sponsorship.</p>
         </article>
       </div>
       <p class="ncc">Also: NCC Cadet, Army Wing, with national training drills, community service and the NCC 'B' Certificate.</p>
@@ -219,7 +325,7 @@
         <div class="info">
           <p><b>Email:</b> ishwaryamohan.24@kgpian.iitkgp.ac.in</p>
           <p><b>GitHub:</b> <a href="https://github.com/ishwaryaaaaaaaaa">ishwaryaaaaaaaaa</a></p>
-          <p><b>LinkedIn:</b> <a href="https://www.linkedin.com/in/ishwarya-mohan-b93b06215">ishwarya-mohan</a></p>
+          <p><b>LinkedIn:</b> <a href="https://www.linkedin.com/in/ishwaryaamohann/">ishwaryaamohann</a></p>
         </div>
       </div>
       <form id="form" class="form">
@@ -233,6 +339,6 @@
   </section>
 
   <footer>© <span id="year"></span> Ishwarya Mohan</footer>
-  <script src="script.js"></script>
+  <script src="script.js?v=rose3"></script>
 </body>
 </html>

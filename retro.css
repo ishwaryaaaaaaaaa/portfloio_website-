@@ -1,0 +1,108 @@
+/* Retro look for the book. Pictures live in retro/. */
+:root{
+  --ink:#2b1a14;--paper:#f1e3c3;--card:#f6ebd0;--edge:#cbb083;
+  --red:#b83c22;--ochre:#d99a1f;--teal:#1f6f6b;--plum:#7b2342;--green-lt:#59692c;--cream:#f8ecd0;
+  --serif:'Old Standard TT',Georgia,serif;--type:'Special Elite','Courier New',monospace;--fat:'Shrikhand',Georgia,serif;--disc:'Righteous',sans-serif;
+  --stripes:linear-gradient(var(--red) 0 25%,var(--ochre) 25% 50%,#e9c987 50% 75%,var(--teal) 75%);
+}
+body{background:#1c110d}
+
+/* the desk is a wall of tapes */
+.desk{background:radial-gradient(75% 85% at 50% 50%,#1a0d0855,#120805a8),linear-gradient(100deg,#c9682f55,transparent 45%),url(retro/tapes.webp) 50% 0/400px auto}
+.graph-paper{background:url(retro/news.webp) 0 0/366px auto}
+.top{background:#170c0bf0;border-bottom:5px solid;border-image:linear-gradient(90deg,var(--red) 0 25%,var(--ochre) 25% 50%,#e9c987 50% 75%,var(--teal) 75%) 1}
+.brand{font:400 1.45rem/1 var(--fat);color:#f3b843}
+.top nav a,.touch{font-family:var(--disc);font-size:1rem}
+.board{background:linear-gradient(#2b0f1430,#2b0f1430),url(retro/floral.webp) 0 0/303px auto}
+
+/* covers */
+.leather{background:radial-gradient(90% 90% at 50% 45%,transparent 40%,#0c0f06b0),url(retro/stars.webp) 50% 50%/cover;box-shadow:inset 0 0 0 2px #14180a}
+.leather.front{background:radial-gradient(90% 90% at 50% 50%,transparent 50%,#3a071f99),url(retro/swirl.webp) 50% 50%/cover}
+.plate{width:400px;padding:0 24px 26px;color:var(--ink);background:var(--grain),var(--card);border-radius:10px;box-shadow:0 14px 30px #0008;overflow:hidden}
+.plate::before{content:"";display:block;height:52px;margin:0 -24px 24px;background:var(--stripes)}
+.cover-name{font:400 4.3rem/.95 var(--fat);color:var(--red);margin:12px 0 16px}
+.open-btn{font-family:var(--disc);background:var(--ink);border-color:var(--ink)}
+.leather h1{left:46px;top:44px;rotate:0deg;font-size:3.2rem;line-height:1}
+.cutout .row{display:flex;gap:5px;margin-bottom:12px}
+.cut{min-width:54px;height:66px;padding:0 5px;display:grid;place-items:center;color:var(--ink);box-shadow:0 4px 7px #0009}
+.cut.a{background:linear-gradient(#efe3c5d9,#efe3c5d9),url(retro/news.webp);font-family:'Abril Fatface',serif;clip-path:polygon(3% 5%,97% 0,100% 94%,5% 100%)}
+.cut.b{background:var(--red);color:var(--cream);font-family:var(--disc);clip-path:polygon(0 0,96% 6%,100% 100%,6% 95%)}
+.cut.c{background:#1d1714;color:var(--cream);font-family:var(--serif);font-weight:700;clip-path:polygon(5% 0,100% 4%,95% 100%,0 96%)}
+.cut.d{background:var(--ochre);font-family:var(--fat);clip-path:polygon(0 6%,100% 0,96% 95%,4% 100%)}
+.cut.e{background:#efe3c5;font-family:var(--type);clip-path:polygon(4% 3%,98% 0,95% 98%,0 100%)}
+.polaroid{top:232px}
+.degree{left:46px;top:300px;padding:18px 18px 10px;font-size:1.15rem;line-height:1.4;color:var(--ink);background:linear-gradient(#f1e3c3e0,#f1e3c3e0),url(retro/news.webp);rotate:-3deg;box-shadow:0 8px 14px #0008}
+.doodles{left:50px}
+
+/* pages */
+.paper::after{content:"";position:absolute;left:0;right:0;bottom:0;height:16px;background:var(--stripes)}
+.paper h2,dialog h2{font:400 3.1rem/1.05 var(--fat);color:var(--red);text-shadow:2px 2px 0 #f0c76a;rotate:-2deg;padding-bottom:0;background:none}
+.sub{font-size:1.02rem}
+.roles{font-size:.9rem;letter-spacing:-.03em}
+.lead{font-weight:700;font-size:1.5rem}
+.hand{font:400 1.8rem/1 var(--fat);color:var(--teal)}
+.skills dt{font:400 1.45rem/1.1 var(--disc);color:var(--teal)}.beyond dt{color:var(--plum)}
+.job h3{font:400 1.55rem/1.1 var(--disc)}
+.stamp{font-family:var(--type);padding:6px 10px 2px}
+.sticky{font:400 1.25rem/1.3 var(--type);background:linear-gradient(170deg,#f0c65c,#dda32f)}
+.sticky.pink{background:linear-gradient(170deg,#e9a79d,#d5857d)}
+.turn-hint{font:400 1.25rem var(--fat);color:var(--teal);bottom:32px}
+.bye{font:400 1.6rem var(--fat);color:var(--plum)}
+.mail{font-size:.9rem}
+.tabs button{font-family:var(--disc);font-size:.95rem;color:#24140e;background:linear-gradient(90deg,transparent 88%,#fff5 88% 92%,transparent 92%),var(--grain),var(--c)}
+.tabs button.on{font-weight:400}
+
+/* taped-in pictures */
+.print{position:absolute;border:9px solid #f8f0dc;box-shadow:0 9px 18px -4px #0008}
+.tape-print{right:52px;bottom:76px;width:166px;rotate:4deg}
+.radio-print{right:84px;bottom:52px;width:196px;rotate:3deg}
+.swirl-print{left:140px;bottom:44px;width:250px;height:150px;object-fit:cover;rotate:-3deg}
+.sticky.pink{margin:60px 0 0 6px!important}
+
+.corner.low{top:auto;bottom:34px;right:54px;width:150px}
+p .plain:not(:last-child){margin-right:14px}.plain{margin-right:0}
+
+/* projects are cassettes */
+.cards{gap:17px;margin-top:24px}.cards.tight{gap:13px;margin-top:16px}
+.card,.tight .card{grid-template-columns:1fr 52px;gap:9px;align-items:stretch;padding:9px 10px;border:0;border-radius:10px;background:
+  radial-gradient(circle,#a79c8e 2px,transparent 2.6px) 0 0/calc(100% - 2px) calc(100% - 2px),var(--grain),linear-gradient(#40342f,#241b18);
+  box-shadow:0 5px 10px -2px #3a251a99,inset 0 1px 0 #ffffff2e,inset 0 0 0 1px #0007}
+.card::before{content:none}
+.label{display:block;border-radius:5px;overflow:hidden;background:repeating-linear-gradient(transparent 0 21px,#b8472a1f 21px 22px),var(--card)}
+.strip{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:4px 11px 3px;color:#fff6e0;background:var(--c);border-bottom:3px solid #e9c987}
+.card b{font:400 1.28rem/1.2 var(--disc)}
+.strip i{font:400 .86rem/1 var(--type);white-space:nowrap;padding-top:3px}
+.inlay{display:grid;grid-template-columns:52px 1fr;gap:12px;align-items:center;padding:7px 11px 8px}
+.card .ink{width:50px;color:var(--c)}
+.card .line{font-size:1.03rem;line-height:1.15;margin:0 0 6px}
+.chip{font:400 .78rem/1.35 var(--type);padding:3px 8px 0;border-radius:3px;background:#e6d3a6}
+.reels{display:flex;flex-direction:column;justify-content:space-evenly;align-items:center;border-radius:8px;background:linear-gradient(90deg,transparent 46%,#5a3a26 46% 54%,transparent 54%),#120d0b;box-shadow:inset 0 0 0 2px #6b5c50}
+.reels i{width:36px;height:36px;border-radius:50%;background:radial-gradient(circle,#120d0b 0 6px,transparent 6.5px),repeating-conic-gradient(#120d0b 0 14deg,#f3e8d2 14deg 60deg);border:4px solid #f3e8d2;box-shadow:0 0 0 3px #4a3022}
+.card:hover .reels i,.card:focus-visible .reels i{animation:spin 2.4s linear infinite}
+@keyframes spin{to{rotate:360deg}}
+.under{margin:-4px 4px 6px!important}
+
+/* pulled-out tape */
+dialog{padding-top:0;overflow-x:hidden}
+.band{height:84px;margin:0 -40px 22px;background:url(retro/floral.webp) 0 30%/320px auto;position:relative}
+.band::after{content:"";position:absolute;inset:auto 0 0;height:14px;background:var(--stripes)}
+.close{background:var(--card);border-radius:50%;line-height:1.2}
+dialog .ink{color:var(--teal);width:74px}
+
+@media(max-width:899px){
+  html{scroll-padding-top:104px}
+  .top{gap:4px 10px}.brand{font-size:1.15rem}.touch{padding:4px 11px;font-size:.88rem}
+  .doodles{left:auto}
+  .desk{background:linear-gradient(#1a0d08b0,#1a0d08b0),url(retro/tapes.webp) 0 0/300px auto}
+  .leather h1,.degree,.polaroid{top:auto;left:auto}
+  .cutout .row{gap:3px}.cut{min-width:0;flex:0 1 38px;height:50px;padding:0}.leather h1{font-size:2.1rem}
+  .degree{width:max-content;max-width:100%}
+  .paper,.paper.back{padding-bottom:44px}
+  .paper h2{font-size:2.5rem}
+  .print{position:static;display:block;margin:28px auto 6px}
+  .sticky.pink{margin-left:10px!important}
+  .card,.tight .card{grid-template-columns:1fr 42px;padding:8px}
+  .inlay{grid-template-columns:1fr}.inlay .ink{display:none}
+  .reels i{width:28px;height:28px}
+  .band{margin-inline:-22px}
+}
