@@ -174,4 +174,4 @@ dialog .ink{color:var(--hot)}dialog h2{font-size:2.9rem}dialog h2::before{conten
 @media(max-width:600px){.icons{grid-template-columns:repeat(5,minmax(0,1fr));gap:0}.icons a,.icons button{font-size:1rem;padding-inline:0}}
 .all{margin-top:34px}.feature .links .full,dialog .links .full{color:var(--gold)}
 .about-grid a{color:var(--gold);text-underline-offset:4px}.motto{margin-top:26px!important;padding-left:18px;border-left:4px solid var(--gold);font:400 1.5rem/1.25 var(--type);color:var(--hot)}
-.facts .me{display:block;width:100%;aspect-ratio:1/1;object-fit:cover;object-position:50% 30%;border:2px solid #8fb4c2;border-radius:6px;margin-bottom:24px}
+.facts .id{display:grid;grid-template-columns:minmax(0,47%) minmax(0,1fr);gap:20px;align-items:start}.facts .id dl{margin:0}.facts .me{display:block;width:100%;height:auto;border:2px solid #8fb4c2;border-radius:6px}
