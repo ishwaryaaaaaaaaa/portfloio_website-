@@ -1,4 +1,4 @@
-// The desktop on the front page of dark.html: windows, clock and terminal.
+// The desktop on the front page of index.html: windows, clock and terminal.
 
 // ---- windows: drag by the title bar, minimise, close ----
 const wins = $$('.desk .win');
